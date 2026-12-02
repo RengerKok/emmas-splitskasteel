@@ -1,5 +1,6 @@
 import type { ClockProgress } from './clock';
 import type { UnicornProgress } from './unicorn';
+import type { KitchenProgress } from './kitchen';
 
 export type Mode = 'tower' | 'magic' | 'treasure' | 'garden' | 'mission';
 export type Level = 1 | 2 | 3;
@@ -45,6 +46,7 @@ export interface Progress {
   availableXp: number;
   clock: ClockProgress;
   unicorn: UnicornProgress;
+  kitchen: KitchenProgress;
   solved: number;
   correct: number;
   level: Level;

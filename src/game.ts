@@ -3,6 +3,7 @@ import { readTreasureHighscore, readTreasureRound, TREASURE_SECONDS } from './tr
 import { categoriesFor, categoryOf, clockLevel, defaultClockProgress, readClockProgress, skillMastered } from './clock';
 import type { ClockMode } from './clock';
 import { defaultUnicorn, readUnicorn } from './unicorn';
+import { defaultKitchen, readKitchen } from './kitchen';
 
 export const STORAGE_KEY = 'emmas-magische-splitskasteel-v1';
 
@@ -178,6 +179,7 @@ export function defaultProgress(): Progress {
     availableXp: 0,
     clock: defaultClockProgress(),
     unicorn: defaultUnicorn(),
+    kitchen: defaultKitchen(),
     solved: 0,
     correct: 0,
     level: 1,
@@ -214,6 +216,7 @@ export function loadProgress(raw: string | null): Progress {
     availableXp: (parsed as { version: number }).version === 1 ? data.xp : typeof data.availableXp === 'number' && Number.isFinite(data.availableXp) && data.availableXp >= 0 ? Math.min(data.availableXp, data.xp) : 0,
     clock: readClockProgress(data.clock),
     unicorn: readUnicorn(data.unicorn),
+    kitchen: readKitchen(data.kitchen),
     name: typeof data.name === 'string' && data.name.trim() ? data.name.slice(0, 20) : base.name,
     unlocked: Array.isArray(data.unlocked) ? data.unlocked.filter((id) => OUTFITS.some((item) => item.id === id)) : base.unlocked,
     outfit: data.outfit && typeof data.outfit === 'object' ? data.outfit : base.outfit,

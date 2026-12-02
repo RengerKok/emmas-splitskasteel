@@ -49,6 +49,12 @@ Na publicatie van een update: open de app met internet aan, wacht even en sluit 
 
 Kies een kamer op het kasteelplein. In de Rekentoren en Prinsessenmissie gebruikt Emma het grote toetsenbord; de Toverkamer geeft meerkeuzevragen; in de Magische Tuin verdeelt ze voorwerpen. Hints, niveaukeuze, geluid en ouderinstellingen zijn beschikbaar. XP en kleding worden lokaal bewaard. De ouderhoek kan voortgang exporteren naar JSON en later weer importeren. Bewaar het JSON-bestand op een vertrouwde plek; het bevat geen achternaam, geboortedatum of andere profielgegevens.
 
+### De Kasteelkeuken: leren vermenigvuldigen
+
+De keuken introduceert keersommen als gelijke groepjes en herhaald optellen. Kies een tafel van 1 t/m 10 en speel een bakspel met vier opdrachten: plaats gelijke groepjes blokjes op de bakplaat, spring steeds evenveel verder in het springrecept, of los een bakbestelling op zonder afbeeldingen. Een vrijwillige hint toont groepjes en de bijbehorende optelsom. Er is geen tijdslimiet; fouten kunnen opnieuw worden geprobeerd. Een afgebroken ronde wordt niet hervat, maar reeds verdiende versieringen blijven bewaard.
+
+Elke twee goed afgeronde keukensommen, ook met hulp of na een fout, leveren een blijvende versiering op. In het bakatelier zijn taart en cupcake afzonderlijk te versieren met verdiend glazuur, strooisels en versieringen; deze kosten geen XP. De ouderhoek toont keukenpogingen en goede antwoorden per tafel; een verkeerde sprong telt als een foutieve poging. Voortgang en ontwerpen blijven lokaal bewaard, gaan mee in export/import en worden bij opnieuw beginnen gewist. Oudere voortgang krijgt een lege keuken zonder andere gegevens te verliezen.
+
 ### Schatkamer: twee minuten rekenmagie
 
 - Een ronde duurt altijd **120 seconden**, ook wanneer eerder 30 of 60 seconden was ingesteld. Pauze bevriest de resterende tijd; na hervatten loopt de klok verder. Zonder pauze loopt de tijd ook door als de app op de achtergrond staat.

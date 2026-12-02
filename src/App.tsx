@@ -4,10 +4,11 @@ import Princess from './Princess';
 import OutfitArt from './OutfitArt';
 import ClockValley, { ClockProgressPanel } from './ClockValley';
 import TreasureResults, { TreasureRecord } from './TreasureResults';
+import CastleKitchen from './CastleKitchen';
 import { pauseTreasureClock, remainingTime, resumeTreasureClock, saveTreasureRound, startTreasureClock, TREASURE_SECONDS } from './treasure';
 import type { Level, Mode, OutfitCategory, Problem, Progress, TreasureAttempt, TreasureRound } from './types';
 
-type Screen = 'home' | 'play' | 'wardrobe' | 'parent' | 'treasure-results' | 'valley';
+type Screen = 'home' | 'play' | 'wardrobe' | 'parent' | 'treasure-results' | 'valley' | 'kitchen';
 const MODES: { id: Mode; title: string; subtitle: string; icon: string; color: string }[] = [
   { id: 'tower', title: 'Rekentoren', subtitle: 'Vul de splitsing in', icon: '🏰', color: 'lilac' },
   { id: 'magic', title: 'Toverkamer', subtitle: 'Kies het juiste antwoord', icon: '🪄', color: 'blue' },
@@ -284,6 +285,10 @@ function App() {
     return <ClockValley progress={progress} setProgress={setProgress} onHome={() => setScreen('home')} onChime={playChime} storageError={errorText} />;
   }
 
+  if (screen === 'kitchen') {
+    return <CastleKitchen progress={progress} setProgress={setProgress} onHome={() => setScreen('home')} storageError={errorText} />;
+  }
+
   if (screen === 'parent') {
     return <main className="app-shell parent-shell">
       <header className="topbar"><button className="back-button" onClick={() => { setScreen('home'); if (!storageBlocked) setErrorText(''); }}>← Terug</button><div className="brand-mini">🛡️ Ouderhoek</div><div className="xp-pill">✨ {progress.xp} XP</div></header>
@@ -306,6 +311,7 @@ function App() {
           <label className="check-label"><input type="checkbox" checked={progress.timerEnabled} onChange={(event) => setSaved((old) => ({ ...old, timerEnabled: event.target.checked }))} /> Schatkamer beschikbaar</label>
         </div>
         <ClockProgressPanel progress={progress} setProgress={setProgress} />
+        <div className="settings-card"><h2>De kasteelkeuken</h2><p>{progress.kitchen.correct} keukensommen goed · {progress.kitchen.attempts} pogingen</p><p>{progress.kitchen.tableCorrect.map((correct, index) => `Tafel ${index + 1}: ${correct}`).join(' · ')}</p><p>{progress.kitchen.correct >= 16 ? 'Alle versieringen verdiend!' : `Nog ${Math.max(0, 2 - progress.kitchen.correct % 2)} goede ${progress.kitchen.correct % 2 ? 'som' : 'sommen'} tot de volgende versiering.`}</p></div>
         <TreasureRecord highscore={progress.treasureHighscore} />
         {progress.lastTreasureRound && <button className="secondary-button" onClick={() => setScreen('treasure-results')}>📖 Bekijk het laatste schattenboek</button>}
         <div className="settings-card">
@@ -393,7 +399,7 @@ function App() {
     <section className="mode-section"><div className="section-heading"><div><p className="eyebrow">KIES JE AVONTUUR</p><h2>Waar gaan we heen?</h2></div><div className="level-chip">🌱 {progress.selectedLevel === 'auto' ? 'Niveau ' + getLevel(progress) : `Niveau ${progress.selectedLevel}`}</div></div>
       <div className="mode-grid">{MODES.filter((item) => item.id !== 'treasure' || progress.timerEnabled).map((item) => <button key={item.id} className={`mode-card ${item.color}`} onClick={() => begin(item.id)}><span className="mode-icon">{item.icon}</span><span className="mode-text"><strong>{item.title}</strong><small>{item.subtitle}</small></span><span className="mode-arrow">→</span></button>)}</div>
     </section>
-    <section className="home-treasure"><button className="primary-button" onClick={() => setScreen('valley')}>Naar de Klokkenvallei! 🦄</button></section>
+    <section className="home-treasure"><button className="primary-button" onClick={() => setScreen('kitchen')}>Naar de Kasteelkeuken! 🧁</button> <button className="primary-button" onClick={() => setScreen('valley')}>Naar de Klokkenvallei! 🦄</button></section>
     {progress.timerEnabled && <section className="home-treasure">
       <TreasureRecord highscore={progress.treasureHighscore} />
       {progress.lastTreasureRound && <button className="secondary-button" onClick={() => setScreen('treasure-results')}>📖 Mijn schattenboek</button>}

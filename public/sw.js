@@ -1,4 +1,4 @@
-const CACHE = 'splitskasteel-v5.1-klokkenvallei';
+const CACHE = 'splitskasteel-v5.3-keerspelletjes';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon.svg'];
 
 self.addEventListener('install', (event) => {

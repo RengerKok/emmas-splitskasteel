@@ -1,0 +1,70 @@
+.kitchen-shell { background: linear-gradient(160deg, #fff4eb, #fff8f8 50%, #f5eaff); min-height: 100vh; }
+.kitchen-menu, .kitchen-lesson, .kitchen-practice, .kitchen-decorate { max-width: 1050px; margin: 0 auto; padding: 28px 24px 70px; }
+.kitchen-shell h1 { color: #693b70; }
+.kitchen-shell h2 { color: #744668; margin-top: 30px; }
+.kitchen-hero { padding: 30px; border-radius: 28px; background: linear-gradient(120deg, #ffe2df, #fff4ce); }
+.kitchen-hero h1 { margin: 8px 0; }
+.kitchen-hero > span { display: block; font-size: 3rem; }
+.kitchen-lesson-button { margin-top: 20px; }
+.kitchen-tables, .bake-picker { display: flex; flex-wrap: wrap; gap: 8px; }
+.kitchen-tables button, .bake-picker button { border: 2px solid #e8c8d8; background: white; border-radius: 14px; padding: 12px 17px; font-size: 1.1rem; font-weight: 800; color: #744668; cursor: pointer; }
+.kitchen-tables button[aria-pressed="true"], .bake-picker button[aria-pressed="true"] { border-color: #b55691; background: #fae0ef; }
+.kitchen-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.kitchen-options button { border: 2px solid #f1d6e0; border-radius: 20px; background: white; padding: 18px; text-align: left; color: #744668; cursor: pointer; }
+.kitchen-options span, .kitchen-options strong, .kitchen-options small { display: block; }
+.kitchen-options span { font-size: 2rem; }
+.kitchen-options small { margin-top: 6px; }
+.kitchen-reward { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin-top: 24px; padding: 20px; background: #fff0c9; border-radius: 20px; }
+.kitchen-reward p { margin-bottom: 0; }
+.kitchen-lesson, .kitchen-practice, .kitchen-decorate { line-height: 1.6; }
+.kitchen-blocks, .kitchen-plates { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 22px 0; }
+.kitchen-block-group, .kitchen-plate { background: #fff; border: 2px solid #ebcdd6; border-radius: 18px; padding: 12px; }
+.kitchen-block-group { width: 100px; min-height: 68px; display: flex; flex-wrap: wrap; align-content: center; justify-content: center; gap: 4px; }
+.kitchen-block { display: inline-block; width: 18px; height: 18px; border-radius: 4px; background: #ec8fae; border: 2px solid #d9749b; box-shadow: inset 2px 2px #ffc7d9; }
+.kitchen-practice { text-align: center; }
+.kitchen-equation { font-size: clamp(2.2rem, 6vw, 4rem); font-weight: 900; color: #98548d; }
+.kitchen-plate { width: 128px; }
+.kitchen-plate strong { display: block; font-size: .9rem; }
+.plate-blocks { min-height: 68px; display: flex; flex-wrap: wrap; align-content: center; justify-content: center; gap: 3px; }
+.kitchen-plate button { border: 0; border-radius: 10px; background: #f7d8e6; color: #744668; font-size: 1.3rem; font-weight: bold; width: 38px; height: 38px; cursor: pointer; }
+.kitchen-plate button:disabled { opacity: .4; }
+.kitchen-plate div:last-child span { display: inline-block; min-width: 26px; }
+.kitchen-hint { background: #fff3cc; padding: 12px; border-radius: 14px; }
+.kitchen-answer { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
+.kitchen-answer label { font-weight: 800; }
+.kitchen-answer input { width: 100px; padding: 10px; border: 2px solid #d9b3c9; border-radius: 12px; font-size: 1.5rem; text-align: center; }
+.kitchen-feedback { padding: 14px; border-radius: 14px; }
+.kitchen-round { display: flex; justify-content: center; gap: 8px; color: #decbd3; font-size: 1.8rem; }
+.kitchen-round .done { color: #e6a42c; }
+.kitchen-bakplaat, .kitchen-jumps { padding: 16px; background: #fff3e4; border: 2px solid #f1d5bc; border-radius: 22px; }
+.kitchen-bakplaat .kitchen-plates { min-height: 100px; align-items: center; }
+.plate-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; font-weight: 800; }
+.plate-controls button:disabled { opacity: .5; }
+.jump-path, .jump-choices { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.jump-path span { padding: 8px 13px; border-radius: 50%; background: #d3efdb; color: #376848; font-weight: 800; }
+.jump-choices button { min-width: 70px; min-height: 54px; border: 2px solid #a1cba9; border-radius: 16px; background: white; color: #376848; font-size: 1.35rem; font-weight: 800; cursor: pointer; }
+.kitchen-finished { max-width: 650px; margin: 35px auto; padding: 35px; text-align: center; background: #fff8df; border-radius: 28px; }
+.kitchen-finished > div:first-child { font-size: 3rem; }
+.kitchen-finished .button-row { justify-content: center; }
+.kitchen-decorate-layout { display: grid; grid-template-columns: minmax(210px, 1fr) 2fr; gap: 28px; margin: 25px 0; align-items: start; }
+.baking-art { min-height: 260px; position: sticky; top: 20px; display: flex; flex-direction: column; align-items: center; justify-content: end; padding: 15px; background: radial-gradient(circle, #fffdf6, #ffe5e9); border-radius: 24px; }
+.baking-decoration { font-size: 3rem; height: 65px; }
+.baking-icing { width: 190px; height: 65px; border-radius: 50% 50% 20% 20%; display: grid; place-items: center; font-size: 1.4rem; box-shadow: inset 0 8px #ffffff55; }
+.baking-base { width: 190px; height: 65px; background: repeating-linear-gradient(#dca47e 0 17px, #f8d7aa 17px 25px); border-radius: 0 0 15px 15px; }
+.baking-plate { width: 230px; height: 15px; border-radius: 50%; background: #d3bce2; }
+.baking-art.cupcake .baking-icing { width: 145px; height: 75px; border-radius: 70% 70% 20% 20%; }
+.baking-art.cupcake .baking-base { width: 125px; background: repeating-linear-gradient(90deg, #c985b0 0 12px, #eab3d2 12px 22px); clip-path: polygon(0 0, 100% 0, 85% 100%, 15% 100%); }
+.kitchen-slot h2 { margin: 0 0 8px; }
+.kitchen-slot { margin-bottom: 20px; }
+.kitchen-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; }
+.kitchen-items button { background: #fff; border: 2px solid #efd6df; border-radius: 15px; padding: 10px; color: #744668; cursor: pointer; }
+.kitchen-items button[aria-pressed="true"] { border-color: #b55691; background: #fae0ef; }
+.kitchen-items button:disabled { opacity: .65; cursor: default; }
+.kitchen-items button span, .kitchen-items button strong, .kitchen-items button small { display: block; }
+.kitchen-items button span { font-size: 1.8rem; }
+@media (max-width: 650px) {
+  .kitchen-options { grid-template-columns: 1fr; }
+  .kitchen-reward { align-items: start; flex-direction: column; }
+  .kitchen-decorate-layout { grid-template-columns: 1fr; }
+  .baking-art { position: static; }
+}
